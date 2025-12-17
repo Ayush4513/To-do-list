@@ -1,0 +1,24 @@
+Priority: ⭐⭐⭐ (Start Here!)
+Time: 3-5 days
+Tech: Flask, Python
+
+Steps:
+□ Create virtual environment: python -m venv venv
+□ Activate venv: source venv/bin/activate (Mac/Linux) or venv\Scripts\activate (Windows)
+□ Install Flask: pip install flask
+□ Create app.py file
+□ Build GET endpoint (list all tasks)
+□ Build POST endpoint (add task)
+□ Build DELETE endpoint (remove task)
+□ Test with Postman or browser
+□ Create requirements.txt: pip freeze > requirements.txt
+□ Initialize Git: git init
+□ Commit code: git add . && git commit -m "Initial commit"
+□ Push to GitHub
+
+Commands Needed:
+- python -m venv venv
+- pip install flask
+- flask run
+- git init, git add, git commit, git push
+
